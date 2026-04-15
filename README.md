@@ -4,9 +4,9 @@ A powerful document analysis tool that uses Retrieval Augmented Generation (RAG)
 
 ## Author
 
-**Chaitanya Vankadaru**  
-AI/ML Engineer | Python Developer | Data Scientist  
-[LinkedIn Profile](https://www.linkedin.com/in/chaitanyavankadaru)
+**Jaswinder singh**  
+AI/ML Engineer | Python Developer | MERN
+
 
 ## Features
 
@@ -41,7 +41,7 @@ AI/ML Engineer | Python Developer | Data Scientist
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/EarthlyAlien/Document-Assistant.git
+https://github.com/Jaswinder165/Domain-Specific-Chatbot-Using-RAG
 cd Document-Assistant
 ```
 
@@ -173,9 +173,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Contact
 
-- **Author**: Chaitanya Vankadaru
-- **LinkedIn**: [Profile](https://www.linkedin.com/in/chaitanyavankadaru)
-- **GitHub**: [EarthlyAlien](https://github.com/EarthlyAlien)
+- **Author**: Jaswinder singh
+- **GitHub**: https://github.com/Jaswinder165
 
 ## Acknowledgments
 
